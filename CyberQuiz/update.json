@@ -1,18 +1,18 @@
 {
   "product": "CyberQuiz",
-  "version": "8.4.1",
-  "versionCode": 85,
+  "version": "8.6.0",
+  "versionCode": 88,
   "channel": "stable",
-  "tag": "CyberQuiz-v8.4.1",
-  "published": "2026-11-25",
+  "tag": "CyberQuiz-v8.6.0",
+  "published": "2026-12-02",
   "notes": {
-    "en": "Courses as tiles with an icon and description; open a course and follow it step by step. New Arduino exercises (LED, button, serial monitor) run in the in-app window.",
-    "nl": "Cursussen als tegels met een plaatje en omschrijving; open een cursus en volg hem stap voor stap. Nieuwe Arduino-oefeningen (LED, knop, seriële monitor) draaien in het ingebouwde venster."
+    "nl": "Kies bij de eerste start je academy (het adres van de website). Wie de app al gebruikte, blijft automatisch op de eigen academy. In Instellingen: andere academy kiezen.",
+    "en": "Choose your academy (the website address) on first start. Existing users stay on their academy automatically. In Settings: choose another academy."
   },
   "apk": {
-    "filename": "CyberQuiz-8.4.1.apk",
-    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/CyberQuiz-v8.4.1/CyberQuiz-8.4.1.apk",
-    "sha256": "c2205267a12dc041181e636274172f1aa8a8837758bedaf2e5a25645ef7ae504",
-    "size": 20945474
+    "filename": "CyberQuiz-8.6.0.apk",
+    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/CyberQuiz-v8.6.0/CyberQuiz-8.6.0.apk",
+    "sha256": "b7fca15c1f6ed473bb2965923af7d2a5f2aba5e8ed96e71f0554407ddc09ad84",
+    "size": 20994626
   }
 }
