@@ -1,18 +1,18 @@
 {
   "product": "CyberQuiz",
-  "version": "9.4.0",
-  "versionCode": 91,
+  "version": "9.5.0",
+  "versionCode": 92,
   "channel": "stable",
-  "tag": "CyberQuiz-v9.4.0",
+  "tag": "CyberQuiz-v9.5.0",
   "published": "2026-12-07",
   "notes": {
-    "nl": "Nieuw: knop Challenges met punten, ranglijst en badges, en challenge-resultaten voor de instructeur.",
-    "en": "New: Challenges button with points, leaderboard and badges, and challenge results for the instructor."
+    "en": "New welcome steps and a clear bottom menu: Start, Courses, Guides, Challenges and Assessments. Progress and settings are under your profile.",
+    "nl": "Nieuwe welkomststappen en een duidelijk menu onderaan: Start, Cursussen, Uitleg, Challenges en Assessments. Voortgang en instellingen staan bij je profiel."
   },
   "apk": {
-    "filename": "CyberQuiz-9.4.0.apk",
-    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/CyberQuiz-v9.4.0/CyberQuiz-9.4.0.apk",
-    "sha256": "679db915ad6a01b2192f4aceb513a6d2b7eec762dfdec63d982f1257cac4c644",
-    "size": 21015106
+    "filename": "CyberQuiz-9.5.0.apk",
+    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/CyberQuiz-v9.5.0/CyberQuiz-9.5.0.apk",
+    "sha256": "881ea30648f28a17b4050acf5caae8918656dca1f18ecdcd1a01ca6fdd8969b5",
+    "size": 21043778
   }
 }
