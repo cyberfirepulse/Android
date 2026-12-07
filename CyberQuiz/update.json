@@ -1,18 +1,18 @@
 {
   "product": "CyberQuiz",
-  "version": "8.8.0",
-  "versionCode": 90,
+  "version": "9.4.0",
+  "versionCode": 91,
   "channel": "stable",
-  "tag": "CyberQuiz-v8.8.0",
-  "published": "2026-12-03",
+  "tag": "CyberQuiz-v9.4.0",
+  "published": "2026-12-07",
   "notes": {
-    "nl": "Studentnummer bij meedoen (als de groep erom vraagt). Assessmentrapporten worden automatisch opgeslagen. Ondersteuning voor een eigen server in het netwerk (koppelstuk, ook via http). Anonieme installatiemelding voor de statistiek.",
-    "en": "Student number when joining (if the group asks for it). Assessment reports are saved automatically. Support for an own server in the network (connector, also via http). Anonymous install report for statistics."
+    "nl": "Nieuw: knop Challenges met punten, ranglijst en badges, en challenge-resultaten voor de instructeur.",
+    "en": "New: Challenges button with points, leaderboard and badges, and challenge results for the instructor."
   },
   "apk": {
-    "filename": "CyberQuiz-8.8.0.apk",
-    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/CyberQuiz-v8.8.0/CyberQuiz-8.8.0.apk",
-    "sha256": "9647aced7f2a9d43cad5a7e9ff083bc072701008d9ae80b5f749eb629396c015",
-    "size": 21006914
+    "filename": "CyberQuiz-9.4.0.apk",
+    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/CyberQuiz-v9.4.0/CyberQuiz-9.4.0.apk",
+    "sha256": "679db915ad6a01b2192f4aceb513a6d2b7eec762dfdec63d982f1257cac4c644",
+    "size": 21015106
   }
 }
