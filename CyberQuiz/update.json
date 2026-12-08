@@ -1,18 +1,18 @@
 {
   "product": "CyberQuiz",
-  "version": "9.5.1",
-  "versionCode": 93,
+  "version": "9.5.2",
+  "versionCode": 94,
   "channel": "stable",
-  "tag": "CyberQuiz-v9.5.1",
-  "published": "2026-12-07",
+  "tag": "CyberQuiz-v9.5.2",
+  "published": "2026-12-08",
   "notes": {
-    "en": "Simpler start: everything of the group is visible at once, with all courses. Clearer texts.",
-    "nl": "Eenvoudiger startscherm: alles van de groep staat meteen in beeld, met alle cursussen. Duidelijkere teksten."
+    "nl": "Challenge past volledig op het scherm; knoppen onderaan blijven zichtbaar",
+    "en": "Challenge fits the screen; bottom buttons stay visible"
   },
   "apk": {
-    "filename": "CyberQuiz-9.5.1.apk",
-    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/CyberQuiz-v9.5.1/CyberQuiz-9.5.1.apk",
-    "sha256": "295a139dee715b150fe4841df09cbdbf2a4e30745b7e1c3c6aafe3f7c9a2c64b",
+    "filename": "CyberQuiz-9.5.2.apk",
+    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/CyberQuiz-v9.5.2/CyberQuiz-9.5.2.apk",
+    "sha256": "9f5043e6edeac3f15356c1b3a2cf6f196ebb64a7e75d140bb168db751ff74d2d",
     "size": 21039682
   }
 }
