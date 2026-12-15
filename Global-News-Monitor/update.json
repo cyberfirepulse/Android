@@ -1,0 +1,18 @@
+{
+    "product":  "Global News Monitor",
+    "version":  "1.0.5",
+    "versionCode":  6,
+    "channel":  "stable",
+    "tag":  "Global-News-Monitor-v1.0.5",
+    "published":  "2026-12-15",
+    "notes":  {
+                  "nl":  "Eerste uitgave op GitHub.",
+                  "en":  "First release on GitHub."
+              },
+    "apk":  {
+                "filename":  "Global-News-Monitor-1.0.5.apk",
+                "download_url":  "https://github.com/cyberfirepulse/Android/releases/download/Global-News-Monitor-v1.0.5/Global-News-Monitor-1.0.5.apk",
+                "sha256":  "4c780a3430f358ed6d92cce1fe4bd571604809599c4d4c18c2fd36ae214ead72",
+                "size":  72843869
+            }
+}
