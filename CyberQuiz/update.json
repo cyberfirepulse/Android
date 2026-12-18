@@ -1,18 +1,18 @@
 {
   "product": "CyberQuiz",
-  "version": "9.10.0",
-  "versionCode": 96,
+  "version": "9.10.1",
+  "versionCode": 97,
   "channel": "stable",
-  "tag": "CyberQuiz-v9.10.0",
-  "published": "2026-12-14",
+  "tag": "CyberQuiz-v9.10.1",
+  "published": "2026-12-18",
   "notes": {
-    "nl": "Terminals voor trainingen, assessments en challenges (Linux, Windows en Cisco), en overige verbeteringen",
-    "en": "Terminals for trainings, assessments and challenges (Linux, Windows and Cisco), and other improvements"
+    "nl": "Navigatie verbeterd: Profiel staat nu als vaste tab in de onderbalk en is altijd zichtbaar gemarkeerd. De knop Terug (bij Voortgang, Vragenbank en Over) gaat weer naar het scherm waar u vandaan kwam, in plaats van altijd naar Start.",
+    "en": "Improved navigation: Profile is now a permanent tab in the bottom bar and always shown as highlighted. The Back button (on Progress, Question bank and About) now returns to the screen you came from, instead of always to Start."
   },
   "apk": {
-    "filename": "CyberQuiz-9.10.0.apk",
-    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/CyberQuiz-v9.10.0/CyberQuiz-9.10.0.apk",
-    "sha256": "3cf303d47c244c5c3a3b9027965ead651dca486d8f13f878db29a800e53c1c2a",
+    "filename": "CyberQuiz-9.10.1.apk",
+    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/CyberQuiz-v9.10.1/CyberQuiz-9.10.1.apk",
+    "sha256": "ff7aa59c3218596f6ab788ad4fc8010452a3847174ace6fa2c779c7d85df1eb9",
     "size": 21051970
   }
 }
