@@ -6,7 +6,7 @@ this repository only serves the update information and release notes.
 
 | App | Folder | Notes |
 | --- | --- | --- |
-| Bijbelstudie | [Bijbelstudie](Bijbelstudie) | [Android 3.1 downloaden](https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.1/Bijbelstudie-3.1.apk) |
+| Bijbelstudie | [Bijbelstudie](Bijbelstudie) | [Android 3.2 downloaden](https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.2/Bijbelstudie-3.2.apk) |
 | AMH — Academy Management Hub (CyberQuiz) | [`CyberQuiz`](CyberQuiz) | Training and assessment app for cybersecurity courses. |
 | Camera-Coach | [`CameraCoach`](CameraCoach) | Current. |
 | | [`CameraWeerCoach`](CameraWeerCoach) | Fallback only, for installs from before the English rename. Keep. |
