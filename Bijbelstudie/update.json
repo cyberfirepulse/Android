@@ -1,7 +1,21 @@
 {
+  "product": "Bijbelstudie",
+  "version": "3.2",
+  "versionCode": 4,
+  "versionName": "3.2",
   "packageName": "nl.bijbelstudie.app",
-  "versionName": "3.1",
-  "versionCode": 3,
-  "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.1/Bijbelstudie-3.1.apk",
-  "sha256": "92de02a9968e1b1175aa493a94b95a51726883db3512599cdd2e15b6e44d2fdf"
+  "channel": "stable",
+  "tag": "Bijbelstudie-v3.2",
+  "published": "2026-12-25",
+  "notes": {
+    "nl": "Versie en updateknop onder Instellingen. Direct lezen zonder overstapmelding."
+  },
+  "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.2/Bijbelstudie-3.2.apk",
+  "sha256": "a01bcfeb20e25ec856a8265de498c4a109487962bd980e330753878c88dae71d",
+  "apk": {
+    "filename": "Bijbelstudie-3.2.apk",
+    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.2/Bijbelstudie-3.2.apk",
+    "sha256": "a01bcfeb20e25ec856a8265de498c4a109487962bd980e330753878c88dae71d",
+    "size": 9784262
+  }
 }
