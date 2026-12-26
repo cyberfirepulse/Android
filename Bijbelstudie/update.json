@@ -1,21 +1,21 @@
 {
   "product": "Bijbelstudie",
-  "version": "3.5",
-  "versionCode": 7,
-  "versionName": "3.5",
+  "version": "3.6",
+  "versionCode": 8,
+  "versionName": "3.6",
   "packageName": "nl.bijbelstudie.app",
   "channel": "stable",
-  "tag": "Bijbelstudie-v3.5",
+  "tag": "Bijbelstudie-v3.6",
   "published": "2026-12-26",
   "notes": {
-    "nl": "Dagteksten met vertaalkeuze en beter contrast, kaarten via OpenStreetMap en eigen afbeeldingen opslaan bij Bouwwerken."
+    "nl": "Maak reizen of importeer GPX en JSON onder Kaarten. Routes verschijnen met aanklikbare haltes. Kies bij het aanmelden of je aangemeld wilt blijven."
   },
-  "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.5/Bijbelstudie-3.5.apk",
-  "sha256": "42e99ff04bba454c30b6b0f8e6f9be7c85f4f8503488f2f800b68b2184aec92a",
+  "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.6/Bijbelstudie-3.6.apk",
+  "sha256": "1659576879eacd81f68ec705a84667c47009b88992c404a153feed5e2c2bcf51",
   "apk": {
-    "filename": "Bijbelstudie-3.5.apk",
-    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.5/Bijbelstudie-3.5.apk",
-    "sha256": "42e99ff04bba454c30b6b0f8e6f9be7c85f4f8503488f2f800b68b2184aec92a",
-    "size": 9854618
+    "filename": "Bijbelstudie-3.6.apk",
+    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.6/Bijbelstudie-3.6.apk",
+    "sha256": "1659576879eacd81f68ec705a84667c47009b88992c404a153feed5e2c2bcf51",
+    "size": 9862875
   }
 }
