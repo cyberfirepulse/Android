@@ -1,21 +1,21 @@
 {
   "product": "Bijbelstudie",
-  "version": "3.3",
-  "versionCode": 5,
-  "versionName": "3.3",
+  "version": "3.4",
+  "versionCode": 6,
+  "versionName": "3.4",
   "packageName": "nl.bijbelstudie.app",
   "channel": "stable",
-  "tag": "Bijbelstudie-v3.3",
-  "published": "2026-12-25",
+  "tag": "Bijbelstudie-v3.4",
+  "published": "2026-12-26",
   "notes": {
-    "nl": "NBG 1951 en meer vertalingen beschikbaar voor offline lezen."
+    "nl": "Bouwwerken, schermrotatie, tijdlijnkaarten, studies importeren, notities bewaren, afspraken bewerken en downloads hervatten."
   },
-  "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.3/Bijbelstudie-3.3.apk",
-  "sha256": "78f3fc9b71e6c7c17330339ab5e92bc7b794ab72e2f5d14b864bfbe14611f842",
+  "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.4/Bijbelstudie-3.4.apk",
+  "sha256": "caec77d48d344e6de727cf61da0f8d46da05ae2ab67fdb69be7e1263f3811160",
   "apk": {
-    "filename": "Bijbelstudie-3.3.apk",
-    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.3/Bijbelstudie-3.3.apk",
-    "sha256": "78f3fc9b71e6c7c17330339ab5e92bc7b794ab72e2f5d14b864bfbe14611f842",
-    "size": 9792454
+    "filename": "Bijbelstudie-3.4.apk",
+    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.4/Bijbelstudie-3.4.apk",
+    "sha256": "caec77d48d344e6de727cf61da0f8d46da05ae2ab67fdb69be7e1263f3811160",
+    "size": 9850522
   }
 }
