@@ -1,21 +1,21 @@
 {
   "product": "Bijbelstudie",
-  "version": "3.6",
-  "versionCode": 8,
-  "versionName": "3.6",
+  "version": "3.7",
+  "versionCode": 9,
+  "versionName": "3.7",
   "packageName": "nl.bijbelstudie.app",
   "channel": "stable",
-  "tag": "Bijbelstudie-v3.6",
-  "published": "2026-12-26",
+  "tag": "Bijbelstudie-v3.7",
+  "published": "2026-12-27",
   "notes": {
-    "nl": "Maak reizen of importeer GPX en JSON onder Kaarten. Routes verschijnen met aanklikbare haltes. Kies bij het aanmelden of je aangemeld wilt blijven."
+    "nl": "Negen Bijbelse reizen met aanklikbare haltes en Bijbelverwijzingen, waaronder de 42 stations uit Numeri 33. Kies Nederlands of English op de kaart. Opgeslagen routes blijven offline beschikbaar."
   },
-  "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.6/Bijbelstudie-3.6.apk",
-  "sha256": "1659576879eacd81f68ec705a84667c47009b88992c404a153feed5e2c2bcf51",
+  "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.7/Bijbelstudie-3.7.apk",
+  "sha256": "01e3ce5c2b4655d1aedd600d8dc651d4fa4ae48f9f61d936569c6005d48e95a2",
   "apk": {
-    "filename": "Bijbelstudie-3.6.apk",
-    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.6/Bijbelstudie-3.6.apk",
-    "sha256": "1659576879eacd81f68ec705a84667c47009b88992c404a153feed5e2c2bcf51",
-    "size": 9862875
+    "filename": "Bijbelstudie-3.7.apk",
+    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.7/Bijbelstudie-3.7.apk",
+    "sha256": "01e3ce5c2b4655d1aedd600d8dc651d4fa4ae48f9f61d936569c6005d48e95a2",
+    "size": 10174848
   }
 }
