@@ -1,21 +1,21 @@
 {
   "product": "Bijbelstudie",
-  "version": "3.8",
-  "versionCode": 10,
-  "versionName": "3.8",
+  "version": "3.9",
+  "versionCode": 11,
+  "versionName": "3.9",
   "packageName": "nl.bijbelstudie.app",
   "channel": "stable",
-  "tag": "Bijbelstudie-v3.8",
+  "tag": "Bijbelstudie-v3.9",
   "published": "2026-12-31",
   "notes": {
-    "nl": "Ondersteuning voor agendasynchronisatie tussen Android en Windows. Automatisch maximaal drie controles per apparaat per dag, plus wijzigingen en handmatige controles. Synchronisatie vereist activering op de server."
+    "nl": "Nu synchroniseren neemt ook de ingeschakelde agenda mee. Android vraagt toestemming om bestaande lokale afspraken over te nemen. De originelen blijven lokaal."
   },
-  "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.8/Bijbelstudie-3.8.apk",
-  "sha256": "866ade5ae18cef325c85248aef39770bdc4f010116b08be4739a4f67124510ed",
+  "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.9/Bijbelstudie-3.9.apk",
+  "sha256": "4640d2888302a9a2d31080c69e2357c794136e03d6812bc34aa3d95fe1f50d2a",
   "apk": {
-    "filename": "Bijbelstudie-3.8.apk",
-    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.8/Bijbelstudie-3.8.apk",
-    "sha256": "866ade5ae18cef325c85248aef39770bdc4f010116b08be4739a4f67124510ed",
+    "filename": "Bijbelstudie-3.9.apk",
+    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.9/Bijbelstudie-3.9.apk",
+    "sha256": "4640d2888302a9a2d31080c69e2357c794136e03d6812bc34aa3d95fe1f50d2a",
     "size": 10179010
   }
 }
