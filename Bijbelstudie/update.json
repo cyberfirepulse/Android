@@ -1,21 +1,21 @@
 {
   "product": "Bijbelstudie",
-  "version": "3.9",
-  "versionCode": 11,
-  "versionName": "3.9",
+  "version": "3.10",
+  "versionCode": 12,
+  "versionName": "3.10",
   "packageName": "nl.bijbelstudie.app",
   "channel": "stable",
-  "tag": "Bijbelstudie-v3.9",
-  "published": "2026-12-31",
+  "tag": "Bijbelstudie-v3.10",
+  "published": "2027-01-02",
   "notes": {
-    "nl": "Nu synchroniseren neemt ook de ingeschakelde agenda mee. Android vraagt toestemming om bestaande lokale afspraken over te nemen. De originelen blijven lokaal."
+    "nl": "Gemeente & Groepen met publicaties, postvak en bijeenkomsten. Groepsfuncties vereisen activering van de nieuwe serverregels. Bevestig wijzigingen en afgelastingen in het postvak en synchroniseer je persoonlijke agenda."
   },
-  "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.9/Bijbelstudie-3.9.apk",
-  "sha256": "4640d2888302a9a2d31080c69e2357c794136e03d6812bc34aa3d95fe1f50d2a",
+  "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.10/Bijbelstudie-3.10.apk",
+  "sha256": "eaa3ff0d11e2772f0e71b169d6d00f8af25ba336cdc9f28108667339e3daa9d5",
   "apk": {
-    "filename": "Bijbelstudie-3.9.apk",
-    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.9/Bijbelstudie-3.9.apk",
-    "sha256": "4640d2888302a9a2d31080c69e2357c794136e03d6812bc34aa3d95fe1f50d2a",
-    "size": 10179010
+    "filename": "Bijbelstudie-3.10.apk",
+    "download_url": "https://github.com/cyberfirepulse/Android/releases/download/Bijbelstudie-v3.10/Bijbelstudie-3.10.apk",
+    "sha256": "eaa3ff0d11e2772f0e71b169d6d00f8af25ba336cdc9f28108667339e3daa9d5",
+    "size": 10187202
   }
 }
